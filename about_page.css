@@ -1,0 +1,2040 @@
+
+/* =========================================
+   DISCOVER NIGERIA — ABOUT PAGE
+   Premium Nigerian Heritage Website
+========================================= */
+
+:root {
+    --green: #087b45;
+    --green-dark: #075632;
+    --green-deep: #043b27;
+    --green-light: #eaf6ee;
+
+    --sky: #80d1f2;
+    --sky-light: #eaf8ff;
+
+    --gold: #d7b35d;
+    --white: #ffffff;
+    --black: #17231d;
+
+    --text: #34483b;
+    --muted: #738078;
+    --border: #e3ece5;
+
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'DM Sans', sans-serif;
+}
+
+/* =========================================
+   GLOBAL STYLES
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--black);
+    background: var(--white);
+    overflow-x: hidden;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--font-heading);
+}
+
+p {
+    color: var(--muted);
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+.section-padding {
+    padding: 105px 8%;
+}
+
+.section-tag {
+    color: var(--green);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+    margin-bottom: 23px;
+}
+
+.section-heading {
+    max-width: 720px;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: clamp(35px, 4.5vw, 58px);
+    line-height: 1.15;
+    color: var(--green-deep);
+}
+
+.section-heading p {
+    margin-top: 18px;
+    max-width: 650px;
+}
+
+/* =================================
+   2. HEADER
+================================= */
+
+.site-header {
+    width: 100%;
+    padding: 24px 4%;
+    position: relative;
+    z-index: 100;
+}
+
+.navbar {
+    width: 100%;
+    max-width: 1200px;
+    min-height: 88px;
+    margin: auto;
+    padding: 12px 14px 12px 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+
+    background: var(--white);
+    border: 1px solid #e1e7ef;
+    border-radius: 17px;
+
+    box-shadow: 0 8px 35px rgba(20, 48, 80, 0.055);
+}
+
+
+/* =================================
+   3. BRAND / LOGO
+================================= */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-left: 15px;
+    
+    flex-shrink: 0;
+}
+
+.brand-logo {
+    width: 70px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+}
+
+.brand-logo img {
+    width: 100%;
+    border-radius: 30px;
+    height: 100%;
+    object-fit: contain;
+}
+
+.brand-name {
+    padding-right: 25px;
+    border-right: 1px solid var(--border);
+}
+
+.brand-name h2 {
+    font-size: 25px;
+    line-height: 1.1;
+    font-weight: 800;
+    letter-spacing: -1px;
+    color: var(--primary);
+}
+
+.brand-name span {
+    display: block;
+    margin-top: 4px;
+    color: green;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+
+/* =================================
+   4. NAVIGATION CONTAINER
+================================= */
+
+.navigation-container {
+     min-height: 45px;
+    padding: 0 16px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    border-radius: 9px;
+
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+
+    transition: all 0.25s ease;
+}
+
+.navigation-links {
+    border: 1px solid #d5dfeb;
+    color: var(--primary);
+    background: white;
+}
+
+.navigation-links:hover{
+    border-color: var(--blue);
+    background: #f2f7ff;
+}
+
+
+/* NORMAL NAVIGATION LINKS */
+
+.nav-link {
+    position: relative;
+    padding: 12px 0;
+
+    color: #526176;
+    font-size: 13px;
+    font-weight: 600;
+
+    white-space: nowrap;
+    transition: color 0.25s ease;
+}
+
+.nav-link:hover,
+.nav-link.active 
+{
+    color: var(--blue);
+}
+
+.nav-link.active::after {
+    content: "";
+
+    position: absolute;
+    bottom: 2px;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: var(--blue);
+    border-radius: 10px;
+}
+
+.join-button {
+    height: 40px;
+    width: 120px;
+    padding: inherit;
+    color: white;
+    border: 2px black;
+    border-radius: 20px;
+    background: linear-gradient(
+        110deg,
+        #1769e8,
+        green
+    );
+
+    box-shadow: 0 9px 20px rgba(23, 105, 232, 0.18);
+}
+
+.join-button span {
+    font-size: 16px;
+    transition: transform 0.25s ease;
+}
+
+.join-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 9px 22px rgba(23, 105, 232, 0.25);
+}
+
+.join-button:hover span {
+    transform: translateX(4px);
+}
+
+/* =================================
+   5. DROPDOWN MENUS
+================================= */
+
+.nav-dropdown {
+    position: relative;
+    color: #526176;
+}
+
+.nav-dropdown summary {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 12px 0;
+
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+
+    list-style: none;
+    cursor: pointer;
+    transition: color 0.25s ease;
+}
+
+.nav-dropdown summary::-webkit-details-marker {
+    display: none;
+}
+
+.nav-dropdown summary:hover,
+.nav-dropdown[open] summary {
+    color: var(--blue);
+}
+
+
+/* CUSTOM DROPDOWN ARROW */
+
+.dropdown-arrow {
+    width: 8px;
+    height: 8px;
+
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+
+    transform: rotate(45deg);
+    transition: transform 0.25s ease;
+
+    margin-top: -4px;
+}
+
+.nav-dropdown[open] .dropdown-arrow {
+    transform: rotate(225deg);
+    margin-top: 5px;
+}
+
+
+/* DROPDOWN CONTENT */
+
+.dropdown-menu {
+    position: absolute;
+    top: calc(100% + 12px);
+    left: -15px;
+
+    min-width: 210px;
+    padding: 10px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+
+    box-shadow: 0 15px 40px rgba(20, 48, 80, 0.12);
+
+    animation: dropdown-appear 0.2s ease;
+}
+
+.dropdown-menu a {
+    padding: 11px 12px;
+    border-radius: 7px;
+
+    color: #526176;
+    font-size: 12px;
+    font-weight: 500;
+
+    transition: background 0.2s, color 0.2s;
+}
+
+.dropdown-menu a:hover {
+    color: var(--blue);
+    background: #edf4ff;
+}
+
+@keyframes dropdown-appear {
+    from {
+        opacity: 0;
+        transform: translateY(7px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =================================
+   7. MOBILE MENU BUTTON
+================================= */
+
+#menu-toggle {
+    display: none;
+}
+
+.menu-icon {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+
+    padding: 10px;
+    cursor: pointer;
+}
+
+.menu-icon span {
+    width: 24px;
+    height: 2px;
+
+    background: var(--primary);
+    border-radius: 5px;
+
+    transition: all 0.25s ease;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero {
+    min-height: 690px;
+    height: 86vh;
+    max-height: 850px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    color: white;
+    overflow: hidden;
+}
+
+.hero-image {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    width: 100%;
+    object-position: center;
+    animation: heroZoom 15s ease-in-out infinite alternate;
+}
+
+.hero-shade {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(2, 48, 28, .88),
+            rgba(4, 74, 43, .53),
+            rgba(4, 65, 37, .08)
+        );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 0 9%;
+    max-width: 1000px;
+    animation: fadeUp 1s ease;
+}
+
+.hero-label {
+    color: #b6f0cc;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+.hero h1 {
+    font-size: clamp(55px, 8vw, 105px);
+    line-height: 1.04;
+    margin: 27px 0;
+    max-width: 850px;
+}
+
+.hero h1 span {
+    display: block;
+    color: #a7e6c0;
+    font-size: clamp(35px, 5vw, 62px);
+    line-height: 1.2;
+}
+
+.hero-content p {
+    max-width: 570px;
+    color: #eff9f2;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.explore-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 30px;
+    padding: 17px 25px;
+    margin-top: 35px;
+    background: var(--green);
+    color: white;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    transition: .35s;
+}
+
+.explore-button span {
+    font-size: 18px;
+    color: var(--sky);
+}
+
+.explore-button:hover {
+    background: var(--sky);
+    color: var(--green-deep);
+    transform: translateY(-4px);
+}
+
+.hero-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 22px 8%;
+    background: rgba(2, 45, 27, .73);
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+    z-index: 3;
+}
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.introduction {
+    background: white;
+}
+
+.introduction-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 10%;
+}
+
+.introduction h2 {
+    font-size: clamp(39px, 5vw, 64px);
+    color: var(--green-deep);
+    line-height: 1.18;
+}
+
+.introduction h2 span {
+    display: block;
+    color: var(--green);
+}
+
+.introduction-text p {
+    margin-bottom: 18px;
+}
+
+.fact-strip {
+    margin-top: 65px;
+    padding: 32px 0;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.fact-strip div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.fact-strip strong {
+    font-family: var(--font-heading);
+    font-size: 39px;
+    color: var(--green);
+}
+
+.fact-strip span {
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 1.3px;
+    font-weight: 700;
+}
+
+/* =========================================
+   GEOGRAPHY
+========================================= */
+
+.geography-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: var(--green-light);
+}
+
+.geography-photo {
+    min-height: 560px;
+}
+
+.geography-photo img {
+    height: 100%;
+    min-height: 560px;
+}
+
+.geography-content {
+    padding: 90px 12%;
+    align-self: center;
+}
+
+.geography-content h2 {
+    color: var(--green-deep);
+    font-size: clamp(36px, 4vw, 52px);
+    line-height: 1.2;
+}
+
+.geography-content p {
+    margin-top: 20px;
+}
+
+/* =========================================
+   STATES
+========================================= */
+
+.states-section {
+    background: white;
+}
+
+.states-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 23px;
+}
+
+.state-card {
+    min-height: 410px;
+    position: relative;
+    overflow: hidden;
+    background: var(--green-deep);
+    isolation: isolate;
+}
+
+.state-featured {
+    grid-row: span 2;
+    min-height: 843px;
+}
+
+.state-card img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    transition: transform .8s;
+    z-index: -2;
+}
+
+.state-card:hover img {
+    transform: scale(1.07);
+}
+
+.state-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(0, 33, 19, .97),
+        rgba(0, 38, 24, .12) 90%
+    );
+    z-index: -1;
+}
+
+.state-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 35px;
+    width: 100%;
+    color: white;
+}
+
+.state-overlay span {
+    color: #a7e9c1;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.state-overlay h3 {
+    font-size: 43px;
+    margin: 12px 0;
+}
+
+.state-overlay p {
+    color: #e8f1eb;
+    font-size: 13px;
+    max-width: 520px;
+}
+
+.other-states {
+    background: var(--green-light);
+    border-left: 5px solid var(--green);
+    margin-top: 35px;
+    padding: 30px;
+}
+
+.other-states h3 {
+    color: var(--green-deep);
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+/* =========================================
+   CULTURE HERO
+========================================= */
+
+.culture-hero {
+    height: 580px;
+    position: relative;
+    overflow: hidden;
+}
+
+.culture-hero > img {
+    height: 100%;
+}
+
+.culture-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(0, 43, 25, .87),
+        rgba(0, 43, 25, .22)
+    );
+}
+
+.culture-hero-text {
+    position: absolute;
+    left: 9%;
+    bottom: 75px;
+    max-width: 750px;
+    color: white;
+    z-index: 2;
+}
+
+.culture-hero-text .section-tag {
+    color: #b3ecc7;
+}
+
+.culture-hero-text h2 {
+    font-size: clamp(46px, 7vw, 83px);
+    line-height: 1.12;
+}
+
+.culture-hero-text h2 span {
+    display: block;
+    color: #a5e8bd;
+}
+
+.culture-hero-text p {
+    color: #f0f7f1;
+    max-width: 550px;
+    margin-top: 20px;
+}
+
+/* CULTURE INTRO */
+
+.culture-description {
+    padding: 65px 12%;
+    max-width: 1150px;
+}
+
+.culture-description p {
+    font-size: 15px;
+    margin-bottom: 15px;
+    color: var(--text);
+}
+
+/* =========================================
+   TRIBAL CULTURE SECTIONS
+========================================= */
+
+.tribe-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: white;
+    min-height: 620px;
+}
+
+.tribe-section.reverse .tribe-image {
+    order: 2;
+}
+
+.tribe-image {
+    min-height: 620px;
+    overflow: hidden;
+}
+
+.tribe-image img {
+    height: 100%;
+    transition: transform .8s;
+}
+
+.tribe-image:hover img {
+    transform: scale(1.04);
+}
+
+.tribe-information {
+    padding: 75px 11%;
+    align-self: center;
+}
+
+.tribe-information h2 {
+    color: var(--green-deep);
+    font-size: clamp(37px, 4vw, 53px);
+    margin: 12px 0 23px;
+}
+
+.tribe-information h4 {
+    color: var(--green);
+    font-family: var(--font-body);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 11px;
+    margin-top: 24px;
+    margin-bottom: 7px;
+}
+
+.tribe-information p {
+    font-size: 13px;
+}
+
+/* OTHER CULTURES */
+
+.other-cultures {
+    background: var(--green-light);
+}
+
+.other-cultures h2 {
+    color: var(--green-deep);
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.other-cultures p {
+    max-width: 850px;
+    margin-bottom: 15px;
+}
+
+/* =========================================
+   LANGUAGE
+========================================= */
+
+.language-section {
+    display: grid;
+    grid-template-columns: .95fr 1.05fr;
+    align-items: center;
+    gap: 9%;
+    background: var(--sky-light);
+}
+
+.language-photo img {
+    height: 490px;
+}
+
+.language-information h2 {
+    color: var(--green-deep);
+    font-size: clamp(37px, 4vw, 54px);
+    line-height: 1.15;
+}
+
+.language-information p {
+    margin-top: 20px;
+}
+
+/* =========================================
+   FOOD
+========================================= */
+
+.food-section {
+    background: white;
+}
+
+.food-gallery {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr;
+    gap: 22px;
+}
+
+.food-card {
+    background: #f4f8f4;
+    overflow: hidden;
+}
+
+.food-card img {
+    height: 260px;
+    transition: .6s;
+}
+
+.food-card:hover img {
+    transform: scale(1.04);
+}
+
+.food-card.food-main img {
+    height: 330px;
+}
+
+.food-card > div {
+    padding: 25px;
+}
+
+.food-card span {
+    color: var(--green);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.food-card h3 {
+    color: var(--green-deep);
+    font-size: 26px;
+    margin: 13px 0;
+}
+
+.food-card p {
+    font-size: 13px;
+}
+
+.popular-foods {
+    margin-top: 35px;
+    padding: 28px;
+    background: var(--green-light);
+}
+
+.popular-foods h3 {
+    font-size: 25px;
+    color: var(--green-deep);
+    margin-bottom: 12px;
+}
+
+.popular-foods p + p {
+    margin-top: 12px;
+}
+
+/* =========================================
+   FASHION
+========================================= */
+
+.fashion-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: var(--green-deep);
+    color: white;
+}
+
+.fashion-photo img {
+    height: 100%;
+    min-height: 570px;
+}
+
+.fashion-information {
+    padding: 90px 12%;
+    align-self: center;
+}
+
+.fashion-information .section-tag {
+    color: #a6e9bf;
+}
+
+.fashion-information h2 {
+    font-size: clamp(37px, 4vw, 54px);
+    line-height: 1.2;
+}
+
+.fashion-information p {
+    color: #e2eee5;
+    margin-top: 20px;
+}
+
+/* =========================================
+   TOURISM
+========================================= */
+
+.tourism-section {
+    background: white;
+}
+
+.tourism-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.tourism-item {
+    overflow: hidden;
+}
+
+.tourism-item img {
+    height: 270px;
+    transition: .6s;
+}
+
+.tourism-item:hover img {
+    transform: scale(1.05);
+}
+
+.tourism-large {
+    grid-column: span 2;
+}
+
+.tourism-large img {
+    height: 350px;
+}
+
+.tourism-item h3 {
+    color: var(--green-deep);
+    font-size: 24px;
+    margin-top: 20px;
+}
+
+.tourism-item p {
+    margin-top: 9px;
+    font-size: 13px;
+}
+
+.landmark-list {
+    margin-top: 45px;
+    padding: 30px;
+    background: var(--sky-light);
+    border-left: 4px solid var(--sky);
+}
+
+.landmark-list h3 {
+    font-size: 25px;
+    color: var(--green-deep);
+    margin-bottom: 12px;
+}
+
+/* =========================================
+   FESTIVALS
+========================================= */
+
+.festival-section {
+    background: var(--green-light);
+}
+
+.festival-gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.festival-gallery article {
+    background: white;
+    padding-bottom: 22px;
+    overflow: hidden;
+}
+
+.festival-gallery img {
+    height: 230px;
+    margin-bottom: 20px;
+    transition: .6s;
+}
+
+.festival-gallery article:hover img {
+    transform: scale(1.04);
+}
+
+.festival-gallery h3,
+.festival-gallery p {
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.festival-gallery h3 {
+    font-size: 22px;
+    color: var(--green-deep);
+    margin-bottom: 10px;
+}
+
+.festival-gallery p {
+    font-size: 13px;
+}
+
+/* =========================================
+   AGRICULTURE
+========================================= */
+
+.agriculture-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #f1f7f1;
+}
+
+.agriculture-image img {
+    height: 100%;
+    min-height: 700px;
+}
+
+.agriculture-information {
+    padding: 80px 12%;
+    align-self: center;
+}
+
+.agriculture-information h2 {
+    color: var(--green-deep);
+    font-size: clamp(38px, 4vw, 55px);
+    line-height: 1.15;
+}
+
+.agriculture-information p {
+    margin-top: 20px;
+}
+
+.agriculture-information h3 {
+    color: var(--green);
+    font-size: 25px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.agriculture-information ul {
+    padding-left: 19px;
+}
+
+.agriculture-information li {
+    color: var(--text);
+    font-size: 13px;
+    line-height: 2;
+    margin-bottom: 5px;
+}
+
+.agriculture-information li strong {
+    color: var(--green-deep);
+}
+
+/* =========================================
+   BUSINESS
+========================================= */
+
+.business-section {
+    background: white;
+}
+
+.business-banner {
+    min-height: 420px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.business-banner > img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+}
+
+.business-banner::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(0, 46, 27, .94),
+        rgba(0, 46, 27, .2)
+    );
+}
+
+.business-banner > div {
+    position: relative;
+    z-index: 2;
+    padding: 65px;
+    max-width: 650px;
+}
+
+.business-banner span {
+    color: #a8e9bf;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 800;
+}
+
+.business-banner h3 {
+    font-size: 40px;
+    margin: 20px 0;
+    line-height: 1.2;
+}
+
+.business-banner p {
+    color: #edf6ef;
+}
+
+.business-list {
+    margin-top: 45px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px 28px;
+}
+
+.business-list article {
+    border-top: 3px solid var(--green);
+    padding-top: 22px;
+    transition: .3s;
+}
+
+.business-list article:hover {
+    border-top-color: var(--sky);
+    transform: translateY(-5px);
+}
+
+.business-list h3 {
+    font-size: 26px;
+    color: var(--green-deep);
+    margin-bottom: 12px;
+}
+
+.business-list p {
+    font-size: 13px;
+}
+
+.business-list span {
+    display: block;
+    margin-top: 18px;
+    color: var(--green);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.1px;
+}
+
+/* =========================================
+   EDUCATION
+========================================= */
+
+.education-section {
+    margin-bottom: 100px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: var(--sky-light);
+}
+
+.education-photo img {
+    height: 100%;
+    min-height: 630px;
+}
+
+.education-information {
+    padding: 85px 12%;
+    align-self: center;
+}
+
+.education-information h2 {
+    color: var(--green-deep);
+    font-size: clamp(38px, 4vw, 53px);
+    line-height: 1.2;
+}
+
+.education-information p {
+    margin-top: 20px;
+}
+
+.education-information h3 {
+    color: var(--green);
+    font-size: 23px;
+    margin-top: 27px;
+    margin-bottom: 12px;
+}
+
+.education-information ul {
+    padding-left: 20px;
+}
+
+.education-information li {
+    color: var(--text);
+    font-size: 13px;
+    line-height: 2;
+}
+
+/* =========================================
+   ENTREPRENEURSHIP
+========================================= */
+
+.entrepreneurship-section {
+
+    background: white;
+}
+
+.opportunity-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.opportunity-gallery article {
+    overflow: hidden;
+}
+
+.opportunity-gallery img {
+    height: 300px;
+    transition: .6s;
+}
+
+.opportunity-gallery article:hover img {
+    transform: scale(1.04);
+}
+
+.opportunity-gallery article > div {
+    padding: 24px 0;
+}
+
+.opportunity-gallery h3 {
+    color: var(--green-deep);
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.opportunity-gallery p {
+    font-size: 13px;
+}
+
+.entrepreneurship-note {
+    margin-top: 35px;
+    padding: 35px;
+    background: var(--green-light);
+    border-left: 5px solid var(--green);
+}
+
+.entrepreneurship-note h3 {
+    font-size: 28px;
+    color: var(--green-deep);
+    margin-bottom: 12px;
+}
+
+/* =========================================
+   FINAL NATIONAL IDENTITY
+========================================= */
+
+.national-identity {
+    margin-bottom: 100px;
+    height: 600px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    color: white;
+}
+
+.national-identity > img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+}
+
+.national-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(0, 43, 26, .93),
+        rgba(0, 43, 26, .25)
+    );
+}
+
+.national-content {
+    position: relative;
+    z-index: 2;
+    padding: 0 9%;
+    max-width: 850px;
+}
+
+.national-content > span {
+    color: #b5edca;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 800;
+}
+
+.national-content h2 {
+    font-size: clamp(48px, 7vw, 83px);
+    line-height: 1.12;
+    margin: 27px 0;
+}
+
+.national-content p {
+    color: #f0f6f1;
+    max-width: 630px;
+}
+
+.national-content strong {
+    display: inline-block;
+    margin-top: 35px;
+    color: #a8eac0;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* =====================================
+   NIGERIA WEBSITE FOOTER
+===================================== */
+
+.nigeria-footer {
+    background: #092f20;
+    color: #ffffff;
+    padding: 85px 6% 25px;
+    position: relative;
+    overflow: hidden;
+}
+
+.footer-container {
+    max-width: 1240px;
+    margin: 0 auto;
+}
+
+/* MAIN FOOTER */
+
+.footer-main {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1.2fr 1.3fr;
+    gap: 55px;
+    padding-bottom: 65px;
+}
+
+/* BRAND */
+
+.footer-brand {
+    max-width: 320px;
+}
+
+.footer-logo {
+    display: inline-block;
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    text-decoration: none;
+    margin-bottom: 22px;
+}
+
+.footer-logo span {
+    color: #e4b94f;
+}
+
+.footer-brand > p {
+    color: #b8c9bf;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 27px;
+}
+
+/* SOCIAL LINKS */
+
+.footer-socials {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-socials a {
+    width: 39px;
+    height: 39px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 50%;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.footer-socials a:hover {
+    background: #e4b94f;
+    border-color: #e4b94f;
+    color: #092f20;
+    transform: translateY(-4px);
+}
+
+/* FOOTER COLUMNS */
+
+.footer-column h3 {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 800;
+    margin: 5px 0 25px;
+    position: relative;
+    padding-bottom: 14px;
+}
+
+.footer-column h3::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 35px;
+    height: 2px;
+    background: #e4b94f;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 15px;
+}
+
+.footer-column ul li a {
+    color: #b8c9bf;
+    font-size: 13.5px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+    color: #e4b94f;
+    padding-left: 5px;
+}
+
+/* CONTACT COLUMN */
+
+.footer-contact > p {
+    color: #b8c9bf;
+    font-size: 13.5px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.footer-email {
+    display: inline-block;
+    color: #e4b94f;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    margin-bottom: 25px;
+}
+
+.footer-contact-button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: fit-content;
+    gap: 22px;
+    padding: 12px 18px;
+    background: #e4b94f;
+    color: #092f20;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 800;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.footer-contact-button:hover {
+    background: #ffffff;
+    transform: translateY(-3px);
+}
+
+/* DIVIDER */
+
+.footer-divider {
+    height: 1px;
+    background: rgba(255,255,255,0.15);
+    margin-bottom: 25px;
+}
+
+/* BOTTOM FOOTER */
+
+.footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.footer-bottom > p {
+    color: #9eb2a5;
+    font-size: 12px;
+    margin: 0;
+}
+
+.footer-bottom-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.footer-bottom-links a,
+.footer-back-top {
+    color: #b8c9bf;
+    font-size: 12px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-bottom-links a:hover,
+.footer-back-top:hover {
+    color: #e4b94f;
+}
+
+.footer-back-top {
+    font-weight: 700;
+}
+
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 950px) {
+
+    .footer-main {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 45px;
+    }
+
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .nigeria-footer {
+        padding: 65px 22px 25px;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr 1fr;
+        gap: 38px 22px;
+        padding-bottom: 45px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+        max-width: 100%;
+    }
+
+    .footer-logo {
+        font-size: 28px;
+    }
+
+    .footer-column h3 {
+        font-size: 14px;
+    }
+
+    .footer-column ul li a,
+    .footer-contact > p {
+        font-size: 12px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    .footer-bottom-links {
+        gap: 20px;
+    }
+
+}
+
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+
+
+
+/* =========================================
+   ANIMATIONS
+========================================= */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes heroZoom {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.06);
+    }
+}
+
+/* =========================================
+   TABLET RESPONSIVENESS
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .section-padding {
+        padding: 80px 6%;
+    }
+
+    .tribe-information {
+        padding: 55px 8%;
+    }
+
+    .geography-content,
+    .fashion-information,
+    .agriculture-information,
+    .education-information {
+        padding: 65px 8%;
+    }
+
+    .festival-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .business-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tribe-section {
+        min-height: 550px;
+    }
+
+    .tribe-image {
+        min-height: 550px;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 700px) {
+
+    .header {
+        height: 68px;
+        padding: 0 5%;
+    }
+
+    .logo {
+        font-size: 11px;
+        gap: 8px;
+    }
+
+    .logo-symbol {
+        height: 34px;
+        width: 34px;
+    }
+
+    .home-link {
+        font-size: 10px;
+    }
+
+    .section-padding {
+        padding: 70px 6%;
+    }
+
+    .hero {
+        height: 760px;
+        min-height: 650px;
+        max-height: none;
+    }
+
+    .hero-content {
+        padding: 0 7%;
+    }
+
+    .hero h1 {
+        font-size: 58px;
+    }
+
+    .hero h1 span {
+        font-size: 37px;
+    }
+
+    .hero-content p {
+        font-size: 13px;
+    }
+
+    .hero-caption {
+        padding: 17px 6%;
+        font-size: 8px;
+        flex-direction: column;
+        gap: 7px;
+    }
+
+    .introduction-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .introduction h2 {
+        font-size: 43px;
+    }
+
+    .fact-strip {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .fact-strip strong {
+        font-size: 32px;
+    }
+
+    .geography-section,
+    .language-section,
+    .fashion-section,
+    .agriculture-section,
+    .education-section {
+        grid-template-columns: 1fr;
+    }
+
+    .geography-photo,
+    .geography-photo img {
+        min-height: 350px;
+        height: 350px;
+    }
+
+    .geography-content,
+    .fashion-information,
+    .agriculture-information,
+    .education-information {
+        padding: 65px 7%;
+    }
+
+    .states-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .state-card,
+    .state-featured {
+        min-height: 420px;
+        grid-row: auto;
+    }
+
+    .state-overlay {
+        padding: 25px;
+    }
+
+    .state-overlay h3 {
+        font-size: 35px;
+    }
+
+    .culture-hero {
+        height: 500px;
+    }
+
+    .culture-hero-text {
+        left: 7%;
+        right: 7%;
+        bottom: 55px;
+    }
+
+    .culture-hero-text h2 {
+        font-size: 48px;
+    }
+
+    .culture-description {
+        padding: 50px 7%;
+    }
+
+    .tribe-section {
+        grid-template-columns: 1fr;
+    }
+
+    .tribe-section.reverse .tribe-image {
+        order: 0;
+    }
+
+    .tribe-image {
+        height: 360px;
+        min-height: 360px;
+    }
+
+    .tribe-information {
+        padding: 55px 7%;
+    }
+
+    .tribe-information h2 {
+        font-size: 42px;
+    }
+
+    .language-photo img {
+        height: 340px;
+    }
+
+    .food-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .food-card img,
+    .food-card.food-main img {
+        height: 280px;
+    }
+
+    .fashion-photo img {
+        min-height: 370px;
+        height: 370px;
+    }
+
+    .tourism-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .tourism-large {
+        grid-column: auto;
+    }
+
+    .tourism-large img,
+    .tourism-item img {
+        height: 270px;
+    }
+
+    .festival-gallery {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    .festival-gallery img {
+        height: 180px;
+    }
+
+    .festival-gallery h3 {
+        font-size: 19px;
+    }
+
+    .agriculture-image img {
+        min-height: 350px;
+        height: 350px;
+    }
+
+    .business-banner {
+        min-height: 400px;
+    }
+
+    .business-banner > div {
+        padding: 35px 25px;
+    }
+
+    .business-banner h3 {
+        font-size: 32px;
+    }
+
+    .business-list {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .education-photo img {
+        min-height: 350px;
+        height: 350px;
+    }
+
+    .opportunity-gallery {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .opportunity-gallery img {
+        height: 260px;
+    }
+
+    .national-identity {
+        height: 550px;
+    }
+
+    .national-content {
+        padding: 0 7%;
+    }
+
+    .national-content h2 {
+        font-size: 50px;
+    }
+
+    .footer {
+        padding: 55px 6% 25px;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE DEVICES
+========================================= */
+
+@media (max-width: 380px) {
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero h1 span {
+        font-size: 31px;
+    }
+
+    .culture-hero-text h2 {
+        font-size: 40px;
+    }
+
+    .festival-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .fact-strip {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .national-content h2 {
+        font-size: 42px;
+    }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
